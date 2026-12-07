@@ -1,0 +1,6 @@
+work/
+weather/*.epw
+__pycache__/
+*.oct
+*.hdr
+*.amb
