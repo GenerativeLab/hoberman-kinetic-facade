@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "From one parametric module to a two-layer kinetic façade: parametric definition, models and simulation code"
+authors:
+  - family-names: Sardone
+    given-names: Laura
+    affiliation: "Department of Structural, Geotechnical and Building Engineering (DISEG), Politecnico di Torino"
+license: MIT
+version: 0.2.0
+date-released: 2026-12-05

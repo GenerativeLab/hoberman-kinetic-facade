@@ -1,0 +1,8 @@
+# model ; weather file ; day of month (default 21). Image-based glare on the 21st of each month, Turin TMYx.
+P19M_GEN05_030_K1_MER-OPQ ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
+P19M_GEN05_030_K3_MER-OPQ ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
+P19X_GEN05_030_STA-ONLY ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
+P19M_GEN05_030_K2_MER-OPQ ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
+P15_BaseOptical_Model ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
+P19X_GEN05_030_K1_MER-KINONLY ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
+P19X_GEN05_030_K3_MER-KINONLY ; ITA_PM_Torino-Caselle.AP.160590_TMYx.2011-2025.epw ; 21
