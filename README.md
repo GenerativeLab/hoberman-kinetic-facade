@@ -1,5 +1,7 @@
 # From one parametric module to a two-layer kinetic façade
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943613.svg)](https://doi.org/10.5281/zenodo.24943613)
+
 Code, parametric definition, models and result tables for the paper *From one parametric module to a two-layer
 kinetic façade: generative design and layer-by-layer assessment of daylight and glare* (L. Sardone, in preparation).
 
